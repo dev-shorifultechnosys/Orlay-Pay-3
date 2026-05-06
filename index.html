@@ -1,0 +1,428 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#061229">
+  <meta name="description" content="Orlay Pay helps organizers, venues, and food & beverage operators streamline ordering, collection, and pickup for high-traffic live events.">
+  <title>Orlay Pay | Sales continuity for high-traffic live events</title>
+
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="site-loader" aria-hidden="true">
+    <img src="assets/images/orlay-icon.png" alt="">
+  </div>
+
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="progress-line" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="site-header" data-header>
+    <nav class="navbar navbar-expand-lg" aria-label="Primary navigation">
+      <div class="container-xxl">
+        <a class="navbar-brand" href="#top" aria-label="Orlay Pay home">
+          <img src="assets/images/orlay-logo.png" alt="Orlay Pay logo" width="146" height="40">
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+            <li class="nav-item"><a class="nav-link" href="#problem">Problem</a></li>
+            <li class="nav-item"><a class="nav-link" href="#solution">Solution</a></li>
+            <li class="nav-item"><a class="nav-link" href="#console">Console</a></li>
+            <li class="nav-item"><a class="nav-link" href="#map">3D Map</a></li>
+            <li class="nav-item"><a class="nav-link" href="#analytics">Analytics</a></li>
+            <li class="nav-item ms-lg-2"><a class="btn btn-brand btn-sm magnetic" href="#demo">Request a demo</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero-section section-space overflow-hidden" data-section>
+      <div class="hero-backdrop" aria-hidden="true">
+        <span class="orb orb-one"></span>
+        <span class="orb orb-two"></span>
+        <span class="line-sweep line-one"></span>
+        <span class="line-sweep line-two"></span>
+      </div>
+
+      <div class="container-xxl position-relative">
+        <div class="row align-items-center g-5 min-vh-lg-100">
+          <div class="col-lg-5">
+            <p class="eyebrow reveal-text" data-split>Sales continuity for high-traffic live events</p>
+            <h1 class="hero-title reveal-text" data-split>The audience is already there. Don't lose sales at peak times.</h1>
+            <p class="hero-copy reveal-up">Orlay Pay helps organizers, venues, and food &amp; beverage operators streamline ordering, collection, and pickup: fewer lines, fewer cancellations, more operational control.</p>
+            <div class="d-flex flex-wrap align-items-center gap-3 reveal-up" style="--delay:.18s">
+              <a class="btn btn-brand btn-lg magnetic" href="#demo">Request a demo <span>→</span></a>
+              <a class="btn btn-ghost btn-lg magnetic" href="#console">View console</a>
+            </div>
+            <p class="micro-strip reveal-up" style="--delay:.32s">Food &amp; beverage · Hospitality · VIP areas · Bar areas · Merchandising</p>
+          </div>
+
+          <div class="col-lg-7">
+            <div class="hero-device-wrap reveal-device" data-parallax-wrap>
+              <div class="floating-badge badge-live" data-parallax="-14"><i></i> Live event overview</div>
+              <div class="floating-badge badge-route" data-parallax="16">3D zone map · animated route</div>
+              <div class="hero-logo-stamp" data-parallax="-8" aria-hidden="true"><img src="assets/images/orlay-logo.png" alt=""></div>
+              <div class="hero-console-card" data-parallax="10">
+                <div class="screen-topbar">
+                  <div class="screen-dots"><span></span><span></span><span></span></div>
+                  <strong>Organizer Console</strong>
+                  <em>Live</em>
+                </div>
+                <div class="screen-body">
+                  <div class="screen-head">
+                    <img src="assets/images/orlay-logo.png" alt="Orlay Pay">
+                    <div>
+                      <small>Summer Festival 2026</small>
+                      <b>Demand and service control</b>
+                    </div>
+                    <div class="signal-pill"><i></i> Now</div>
+                  </div>
+
+                  <div class="kpi-grid">
+                    <article class="kpi-card primary"><small>Revenue</small><b data-count="128540" data-prefix="€">€0</b><span>+18% vs last hour</span></article>
+                    <article class="kpi-card"><small>Orders</small><b data-count="2734">0</b><span>Live order flow</span></article>
+                    <article class="kpi-card"><small>Avg. ticket</small><b>€12.80</b><span>Food + drink mix</span></article>
+                    <article class="kpi-card"><small>Pickup ready</small><b data-count="186">0</b><span>Across 6 points</span></article>
+                  </div>
+
+                  <div class="console-grid">
+                    <div class="mini-map-preview zone-based-preview" aria-label="Animated 3D zone based event map preview">
+                      <div class="mini-map-floor"></div>
+                      <div class="mini-venue-plate"></div>
+                      <div class="mini-zone mz-stage"><strong>PALCO</strong></div>
+                      <div class="mini-zone mz-food"><strong>FOOD COURT</strong></div>
+                      <div class="mini-zone mz-vip"><strong>AREA VIP</strong></div>
+                      <div class="mini-zone mz-bar"><strong>BAR</strong></div>
+                      <div class="mini-zone mz-hospitality"><strong>HOSPITALITY</strong></div>
+                      <div class="mini-zone mz-merch"><strong>MERCH</strong></div>
+                      <div class="mini-zone mz-pick"><strong>PICKUP</strong></div>
+                      <svg class="mini-route-svg" viewBox="0 0 520 310" aria-hidden="true">
+                        <path class="map-route route-a" d="M70 246 C126 178 162 154 220 166 S310 220 384 170 S428 96 472 78"></path>
+                        <path class="map-route route-b" d="M82 100 C142 122 170 180 230 198 S334 220 450 248"></path>
+                        <path class="map-route route-c" d="M120 240 C190 230 224 206 260 164 S326 104 410 84"></path>
+                      </svg>
+                      <span class="route-dot dot-a"></span>
+                      <span class="route-dot dot-b"></span>
+                      <span class="route-dot dot-c"></span>
+                      <button class="pin pin-1" type="button" aria-label="Food Court service point">1</button>
+                      <button class="pin pin-2" type="button" aria-label="VIP service point">2</button>
+                      <button class="pin pin-3" type="button" aria-label="Bar service point">3</button>
+                      <button class="pin pin-4" type="button" aria-label="Pickup service point">4</button>
+                      <div class="mini-map-legend" aria-hidden="true">
+                        <span><i class="lg-food"></i> Food</span>
+                        <span><i class="lg-vip"></i> VIP</span>
+                        <span><i class="lg-bar"></i> Bar</span>
+                        <span><i class="lg-pickup"></i> Pickup</span>
+                      </div>
+                    </div>
+
+                    <div class="console-side">
+                      <div class="trend-card">
+                        <div class="mini-title"><b>Live trend</b><span>revenue</span></div>
+                        <svg viewBox="0 0 260 132" aria-label="Revenue trend chart">
+                          <defs>
+                            <linearGradient id="heroChartFill" x1="0" x2="0" y1="0" y2="1">
+                              <stop offset="0%" stop-color="#27c2f3" stop-opacity=".35"/>
+                              <stop offset="100%" stop-color="#27c2f3" stop-opacity="0"/>
+                            </linearGradient>
+                          </defs>
+                          <path class="chart-fill" d="M10 110 C42 86 64 92 88 62 S140 84 170 48 S216 55 248 20 L248 124 L10 124 Z"></path>
+                          <path class="chart-line" d="M10 110 C42 86 64 92 88 62 S140 84 170 48 S216 55 248 20"></path>
+                        </svg>
+                      </div>
+                      <div class="area-card">
+                        <div class="mini-title"><b>Performance by area</b><span>live</span></div>
+                        <div class="bar-list">
+                          <span style="--w:88%">VIP Lounge</span>
+                          <span style="--w:76%">Food Court</span>
+                          <span style="--w:64%">Bar Central</span>
+                          <span style="--w:52%">Merch</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="hero-alert" data-parallax="-10">
+                <small>Critical area</small>
+                <b>Bar Central</b>
+                <span>Service slowing · adjust staffing</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="problem" class="section-space problem-section" data-section>
+      <div class="container-xxl">
+        <div class="row justify-content-center text-center mb-5">
+          <div class="col-lg-8">
+            <p class="eyebrow reveal-text" data-split>The problem</p>
+            <h2 class="section-title reveal-text" data-split>The sale is lost before payment.</h2>
+            <p class="section-copy reveal-up">When attendance increases, the service point becomes the bottleneck: the audience waits, orders less, or gives up. The staff manages confusion instead of serving. The organizer sees the data only when it's too late.</p>
+          </div>
+        </div>
+
+        <div class="problem-layout">
+          <div class="queue-scene reveal-left">
+            <div class="counter-orbit"></div>
+            <div class="queue-rail"></div>
+            <span class="fan fan-1"></span>
+            <span class="fan fan-2"></span>
+            <span class="fan fan-3"></span>
+            <span class="fan fan-4"></span>
+            <div class="service-card"><b>Service point</b><small>capacity pressure</small></div>
+            <div class="lost-sale-card"><small>Lost sale</small><b>before payment</b></div>
+          </div>
+          <div class="problem-cards" data-animate-group>
+            <article class="glass-card reveal-up" style="--delay:0s"><span>01</span><h3>Queues and double wait</h3><p>The fan wastes time choosing, paying, and picking up.</p></article>
+            <article class="glass-card reveal-up" style="--delay:.12s"><span>02</span><h3>Staff under pressure</h3><p>The counter slows down when it has to reconstruct orders, amounts, and next steps.</p></article>
+            <article class="glass-card reveal-up" style="--delay:.24s"><span>03</span><h3>Fragmented data</h3><p>At the end of the event, it's difficult to understand where demand has been lost.</p></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="solution" class="section-space solution-section" data-section>
+      <div class="container-xxl">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-5">
+            <p class="eyebrow reveal-text" data-split>The solution</p>
+            <h2 class="section-title reveal-text" data-split>A single control system to transform service into revenue.</h2>
+            <p class="section-copy reveal-up">Orlay Pay makes the fan's journey more understandable, the staff's work faster, and the organizer's control clearer. The result is a more orderly event at critical moments.</p>
+          </div>
+          <div class="col-lg-7">
+            <div class="benefit-grid" data-animate-group>
+              <article class="benefit-card reveal-up" style="--delay:0s"><i>✓</i><h3>More orders completed</h3><p>Especially during peak demand windows.</p></article>
+              <article class="benefit-card reveal-up" style="--delay:.12s"><i>⚡</i><h3>Faster counter speed</h3><p>Fewer manual steps, fewer errors, less improvisation.</p></article>
+              <article class="benefit-card reveal-up" style="--delay:.24s"><i>◎</i><h3>More control by area</h3><p>Orders, receipts, pick-ups, and performances can be read by area.</p></article>
+              <article class="benefit-card reveal-up" style="--delay:.36s"><i>↗</i><h3>More post-event value</h3><p>Useful data for deciding on pricing, staffing, and subsequent layout.</p></article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="console" class="section-space console-section" data-section>
+      <div class="container-xxl">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-5">
+            <p class="eyebrow reveal-text" data-split>Screen 1 · Organizer Console</p>
+            <h2 class="section-title reveal-text" data-split>Live event control.</h2>
+            <p class="section-copy reveal-up">Monitor orders, collections, pickups, service points, and critical areas from a single operational view.</p>
+            <p class="caption reveal-up">Understand where demand is growing, where service is slowing, and what to fix during the event.</p>
+          </div>
+          <div class="col-lg-7">
+            <div class="browser-window reveal-device">
+              <div class="browser-bar"><span></span><span></span><span></span><b>orlay-pay / organizer-console</b></div>
+              <div class="browser-content">
+                <div class="dashboard-grid">
+                  <div class="dash-main">
+                    <div class="dash-stat-grid">
+                      <article><small>Revenue</small><b data-count="128540" data-prefix="€">€0</b></article>
+                      <article><small>Orders</small><b data-count="2734">0</b></article>
+                      <article><small>Average ticket</small><b>€12.80</b></article>
+                      <article><small>Pickup ready</small><b data-count="186">0</b></article>
+                    </div>
+                    <div class="large-chart">
+                      <div class="chart-header"><b>Demand over time</b><span>Last 90 minutes</span></div>
+                      <svg viewBox="0 0 560 210" aria-hidden="true">
+                        <path class="grid-line" d="M20 176 H540 M20 130 H540 M20 84 H540 M20 38 H540"></path>
+                        <path class="chart-area-blue" d="M20 176 C88 138 124 150 176 100 S276 124 342 70 S424 90 540 30 L540 196 L20 196 Z"></path>
+                        <path class="chart-line-blue" d="M20 176 C88 138 124 150 176 100 S276 124 342 70 S424 90 540 30"></path>
+                      </svg>
+                    </div>
+                  </div>
+                  <aside class="dash-side">
+                    <div class="status-card hot"><small>Pressure</small><b>Peak demand</b><p>Bar Central and VIP Lounge need attention.</p></div>
+                    <div class="area-progress">
+                      <span style="--w:88%">VIP Lounge</span>
+                      <span style="--w:72%">Food Court A</span>
+                      <span style="--w:61%">Bar Central</span>
+                      <span style="--w:48%">Merch Store</span>
+                    </div>
+                    <div class="tiny-note"><b>Next action</b><p>Redirect staff to Bar Central and open one more pickup lane.</p></div>
+                  </aside>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="map" class="section-space map-section" data-section>
+      <div class="container-xxl">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-5 order-lg-2">
+            <p class="eyebrow reveal-text" data-split>Screen 2 · Map, areas, and routes</p>
+            <h2 class="section-title reveal-text" data-split>The event becomes more readable.</h2>
+            <p class="section-copy reveal-up">Maps, information, and routes help the public understand where to go and reduce repetitive questions to staff.</p>
+            <p class="caption reveal-up">Useful for food courts, bars, hospitality, VIP, merch, and dedicated pickup points.</p>
+            <div class="map-actions reveal-up" role="group" aria-label="Map demo controls">
+              <button class="btn btn-ghost btn-sm active" type="button" data-zone="food">Food Court</button>
+              <button class="btn btn-ghost btn-sm" type="button" data-zone="vip">VIP Area</button>
+              <button class="btn btn-ghost btn-sm" type="button" data-zone="bar">Bar Route</button>
+              <button class="btn btn-brand btn-sm" type="button" data-zone="pickup">Pickup Flow</button>
+            </div>
+          </div>
+          <div class="col-lg-7 order-lg-1">
+            <div class="map-app reveal-device" data-map-stage data-parallax-wrap>
+              <aside class="map-sidebar">
+                <img src="assets/images/orlay-icon.png" alt="Orlay Pay icon">
+                <span>⌘</span><span>◌</span><span>⌁</span><span class="active">⌖</span><span>⚙</span>
+              </aside>
+              <div class="map-main">
+                <div class="map-top">
+                  <div><b>Event map</b><small>Arena Live · high-density service zones</small></div>
+                  <div class="zoom-ui"><span>Zoom <em data-zoom-label>82%</em></span><button type="button">＋</button><button type="button">−</button></div>
+                </div>
+                <div class="map-canvas zone-food" aria-label="Animated 3D zone based event map">
+                  <div class="map-grid-floor"></div>
+                  <div class="venue-shadow"></div>
+                  <div class="venue-plate"></div>
+
+                  <div class="zone zone-stage"><strong>PALCO</strong><small>Main stage</small></div>
+                  <div class="zone zone-food"><strong>FOOD COURT</strong><small>12 vendors</small></div>
+                  <div class="zone zone-vip"><strong>AREA VIP</strong><small>reserved flow</small></div>
+                  <div class="zone zone-bar"><strong>BAR</strong><small>peak point</small></div>
+                  <div class="zone zone-hospitality"><strong>HOSPITALITY</strong><small>premium area</small></div>
+                  <div class="zone zone-merch"><strong>MERCH</strong><small>fan products</small></div>
+                  <div class="zone zone-pickup"><strong>PICKUP</strong><small>ready orders</small></div>
+
+                  <span class="service-dot s1"></span><span class="service-dot s2"></span><span class="service-dot s3"></span><span class="service-dot s4"></span><span class="service-dot s5"></span><span class="service-dot s6"></span><span class="service-dot s7"></span><span class="service-dot s8"></span>
+                  <svg class="route-svg" viewBox="0 0 900 620" aria-hidden="true">
+                    <path class="route-path path-food" d="M94 468 C160 360 220 300 314 290 S430 348 506 316 S622 198 756 160"></path>
+                    <path class="route-path path-vip" d="M108 476 C232 408 292 386 392 326 S542 230 754 166"></path>
+                    <path class="route-path path-bar" d="M118 486 C260 504 394 464 506 416 S656 370 786 438"></path>
+                    <path class="route-path path-pickup" d="M126 484 C238 430 346 450 456 456 S582 506 724 506"></path>
+                  </svg>
+                  <span class="moving-dot moving-one"></span>
+                  <span class="moving-dot moving-two"></span>
+                  <span class="moving-dot moving-three"></span>
+                  <span class="map-label label-food">Food Court route active</span>
+                  <span class="map-label label-vip">VIP area flow</span>
+                  <span class="map-label label-bar">Bar pressure</span>
+                  <span class="map-label label-pickup">Pickup flow</span>
+                  <div class="zone-pulse pulse-food"></div>
+                  <div class="zone-pulse pulse-bar"></div>
+                </div>
+                <div class="map-legend" aria-label="Map legend">
+                  <span><i class="lg-food"></i> Food Court</span>
+                  <span><i class="lg-vip"></i> VIP Area</span>
+                  <span><i class="lg-bar"></i> Bar</span>
+                  <span><i class="lg-hospitality"></i> Hospitality</span>
+                  <span><i class="lg-merch"></i> Merch</span>
+                  <span><i class="lg-pickup"></i> Pickup</span>
+                  <span><i class="lg-route"></i> Flow in real time</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="audience" class="section-space audience-section" data-section>
+      <div class="container-xxl text-center">
+        <p class="eyebrow reveal-text" data-split>Who it's for</p>
+        <h2 class="section-title mx-auto reveal-text" data-split>Designed for events where every minute of queueing costs revenue.</h2>
+        <p class="section-copy mx-auto reveal-up">Orlay Pay is suitable for contexts with high audience density, multiple service points, and demand concentrated in short windows.</p>
+        <div class="chip-marquee reveal-up" aria-label="Supported event types">
+          <div class="chip-track">
+            <span>Festivals</span><span>Concerts</span><span>Stadiums and Arenas</span><span>Food Courts</span><span>Hospitality</span><span>VIP Areas</span><span>Merchandising</span><span>Corporate Events</span>
+            <span>Festivals</span><span>Concerts</span><span>Stadiums and Arenas</span><span>Food Courts</span><span>Hospitality</span><span>VIP Areas</span><span>Merchandising</span><span>Corporate Events</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="analytics" class="section-space analytics-section" data-section>
+      <div class="container-xxl">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-5">
+            <p class="eyebrow reveal-text" data-split>Analytics and Post-Event</p>
+            <h2 class="section-title reveal-text" data-split>The value doesn't end at the end of the evening.</h2>
+            <p class="section-copy reveal-up">Understand what converts, what slows down, and where demand is lost. Use data to improve pricing, staffing, layout, and offerings for your next event.</p>
+          </div>
+          <div class="col-lg-7">
+            <div class="analytics-board reveal-device">
+              <div class="mini-cards">
+                <article><i>↗</i><b>Performance by area</b><p>Which areas are selling and which are slowing down.</p></article>
+                <article><i>⏱</i><b>Real Peaks</b><p>When demand really grows.</p></article>
+                <article><i>▦</i><b>Product mix</b><p>What gets chosen, what gets left behind.</p></article>
+                <article><i>✓</i><b>Better decisions</b><p>Fewer perceptions, more operational evidence.</p></article>
+              </div>
+              <div class="analytics-visual">
+                <div class="analytics-kpis">
+                  <span><small>Conversion</small><b>21%</b></span>
+                  <span><small>Fastest area</small><b>VIP Lounge</b></span>
+                  <span><small>Lost demand</small><b>-8%</b></span>
+                </div>
+                <div class="analytics-charts">
+                  <div class="line-card">
+                    <small>Revenue rhythm</small>
+                    <svg viewBox="0 0 360 150" aria-hidden="true">
+                      <path class="chart-area-blue" d="M10 125 C60 78 95 112 135 82 S206 45 260 70 S326 78 350 35 L350 145 L10 145 Z"></path>
+                      <path class="chart-line-blue" d="M10 125 C60 78 95 112 135 82 S206 45 260 70 S326 78 350 35"></path>
+                    </svg>
+                  </div>
+                  <div class="bars-card" aria-hidden="true"><i style="--h:72%"></i><i style="--h:88%"></i><i style="--h:64%"></i><i style="--h:78%"></i><i style="--h:56%"></i></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="demo" class="section-space cta-section" data-section>
+      <div class="container-xxl">
+        <div class="cta-panel">
+          <div class="row align-items-center g-5">
+            <div class="col-lg-5">
+              <p class="eyebrow eyebrow-dark reveal-text" data-split>Book a demo</p>
+              <h2 class="section-title text-white reveal-text" data-split>Want to understand where your event is losing sales?</h2>
+              <p class="section-copy text-white-50 reveal-up">Book a demo: together we'll analyze flows, bar locations, critical areas, and revenue opportunities.</p>
+              <a class="btn btn-brand btn-lg magnetic reveal-up" href="#demo-form">Request a demo <span>→</span></a>
+            </div>
+            <div class="col-lg-7">
+              <form class="demo-form reveal-device" id="demo-form">
+                <div class="row g-3">
+                  <div class="col-md-6"><label for="name">Name</label><input class="form-control" id="name" name="name" autocomplete="name" required></div>
+                  <div class="col-md-6"><label for="company">Company/venue</label><input class="form-control" id="company" name="company" autocomplete="organization" required></div>
+                  <div class="col-md-6"><label for="eventType">Event type</label><select class="form-select" id="eventType" name="eventType" required><option value="">Select one</option><option>Festival</option><option>Concert</option><option>Stadium / Arena</option><option>Food court</option><option>Corporate event</option><option>Other</option></select></div>
+                  <div class="col-md-6"><label for="email">Email</label><input class="form-control" id="email" name="email" type="email" autocomplete="email" required></div>
+                  <div class="col-md-6"><label for="phone">Phone</label><input class="form-control" id="phone" name="phone" type="tel" autocomplete="tel" required></div>
+                  <div class="col-md-6"><label for="message">Optional message</label><input class="form-control" id="message" name="message" placeholder="Tell us about the event"></div>
+                  <div class="col-12"><button class="btn btn-brand w-100" type="submit">Request a demo</button><p class="privacy-copy">We'll only contact you to evaluate the Orlay Pay Plus project.</p></div>
+                </div>
+                <div class="form-status" role="status" aria-live="polite"></div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container-xxl d-flex flex-column flex-md-row align-items-center justify-content-between gap-3">
+      <img src="assets/images/orlay-logo.png" alt="Orlay Pay logo" width="112" height="31">
+      <p>© <span data-year></span> Orlay Pay. Sales continuity for high-traffic live events.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
